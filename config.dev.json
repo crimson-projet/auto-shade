@@ -16,13 +16,13 @@
     "enable": false,
     "ignoreCommand": []
   },
-  "creator": ["61573867120837"],
-  "developer": ["61573867120837"],
-  "adminBot": ["61573867120837"],
-  "premium": ["61573867120837"],
-  "vipuser": ["61573867120837"],
-  "premiumUsers": ["61573867120837"],
-  "devUsers": ["61573867120837"],
+  "creator": ["61597040247457"],
+  "developer": ["61597040247457"],
+  "adminBot": ["61597040247457"],
+  "premium": ["61597040247457"],
+  "vipuser": ["61597040247457"],
+  "premiumUsers": ["61597040247457"],
+  "devUsers": ["61597040247457"],
   "developerOnly": {
     "enable": false,
     "ignoreCommand": []
@@ -40,8 +40,8 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "Itz Shade",
-  "prefix": "!",
+  "nickNameBot": "ITS KIYOTAKA 🍁 ",
+  "prefix": "∆",
   "noPrefix": true,
   "database": {
     "type": "mongodb",
